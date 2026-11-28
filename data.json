@@ -1,6 +1,6 @@
 {
  "group": "A2O LITE",
- "updated": "2026-11-28T16:41:43+00:00",
+ "updated": "2026-11-28T17:38:55+00:00",
  "charts": [
   {
    "id": "melon-top100",
@@ -45,7 +45,7 @@
    "hits": [
     {
      "rank": 6,
-     "text": "6위 · 단계 하락 1 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
+     "text": "6위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
     }
    ]
   },
@@ -133,15 +133,15 @@
    "group": "global",
    "name": "Apple Music Top 100 Músicas (KR)",
    "status": "error",
-   "error": "The read operation timed out",
+   "error": "HTTP Error 502: Bad Gateway",
    "hits": []
   },
   {
    "id": "apple-albums-kr",
    "group": "global",
    "name": "Apple Music Top 100 Álbuns (KR)",
-   "status": "error",
-   "error": "The read operation timed out",
+   "status": "ok",
+   "size": 100,
    "hits": []
   },
   {
@@ -164,16 +164,16 @@
    "id": "apple-songs-us",
    "group": "global",
    "name": "Apple Music Top 100 Músicas (US)",
-   "status": "error",
-   "error": "HTTP Error 502: Bad Gateway",
+   "status": "ok",
+   "size": 100,
    "hits": []
   },
   {
    "id": "apple-albums-us",
    "group": "global",
    "name": "Apple Music Top 100 Álbuns (US)",
-   "status": "error",
-   "error": "The read operation timed out",
+   "status": "ok",
+   "size": 100,
    "hits": []
   },
   {
@@ -181,7 +181,7 @@
    "group": "global",
    "name": "iTunes Músicas (US)",
    "status": "ok",
-   "size": 89,
+   "size": 88,
    "hits": []
   },
   {
@@ -189,7 +189,7 @@
    "group": "global",
    "name": "iTunes Álbuns (US)",
    "status": "ok",
-   "size": 70,
+   "size": 71,
    "hits": []
   }
  ],
