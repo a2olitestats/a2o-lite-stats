@@ -1,6 +1,6 @@
 {
  "group": "A2O LITE",
- "updated": "2026-11-28T13:57:59+00:00",
+ "updated": "2026-11-28T14:48:31+00:00",
  "charts": [
   {
    "id": "melon-top100",
@@ -11,7 +11,7 @@
    "hits": [
     {
      "rank": 4,
-     "text": "4위 · 단계 하락 1 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
+     "text": "4위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
     }
    ]
   },
@@ -44,8 +44,8 @@
    "size": 100,
    "hits": [
     {
-     "rank": 3,
-     "text": "3위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
+     "rank": 4,
+     "text": "4위 · 단계 하락 1 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
     }
    ]
   },
@@ -53,8 +53,8 @@
    "id": "bugs-realtime",
    "group": "kr",
    "name": "Bugs Realtime",
-   "status": "error",
-   "error": "<urlopen error [Errno 104] Connection reset by peer>",
+   "status": "ok",
+   "size": 103,
    "hits": []
   },
   {
@@ -73,8 +73,8 @@
    "size": 200,
    "hits": [
     {
-     "rank": 3,
-     "text": "3 유지 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음악나누"
+     "rank": 4,
+     "text": "4 1하강 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음악나"
     }
    ]
   },
@@ -132,9 +132,14 @@
    "id": "apple-songs-kr",
    "group": "global",
    "name": "Apple Music Top 100 Músicas (KR)",
-   "status": "error",
-   "error": "The read operation timed out",
-   "hits": []
+   "status": "ok",
+   "size": 100,
+   "hits": [
+    {
+     "rank": 2,
+     "text": "A2O & A2O LITE · 6820428730 · NEON · 2026-10-13 · songs · 1794043761 · 51 · K-Pop · 34 · 음악 · 14 · 팝"
+    }
+   ]
   },
   {
    "id": "apple-albums-kr",
@@ -189,7 +194,7 @@
    "group": "global",
    "name": "iTunes Álbuns (US)",
    "status": "ok",
-   "size": 68,
+   "size": 70,
    "hits": []
   }
  ],
@@ -209,7 +214,7 @@
    ]
   }
  ],
- "deezer_fans": 2036,
+ "deezer_fans": 2038,
  "history": [
   {
    "date": "2026-11-28",
