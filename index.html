@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stats</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+:root{--bg:#fff;--fg:#1d1320;--mut:#6b5d70;--card:#f7f0f8;--ac:#d6336c;--ok:#2b9348;--er:#c92a2a}
+@media(prefers-color-scheme:dark){:root{--bg:#140c17;--fg:#f4eaf6;--mut:#a996ae;--card:#211528}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,sans-serif}
+main{max-width:1000px;margin:auto;padding:24px 16px}h1{margin:0;font-size:2rem}h1 span,.up{color:var(--ac)}
+h2{margin:36px 0 12px}.mut{color:var(--mut);font-size:.85rem}.up{font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.card{background:var(--card);border-radius:14px;padding:14px}.big{font-size:1.7rem;font-weight:700}
+.mv img{width:100%;border-radius:10px;aspect-ratio:16/9;object-fit:cover}.mv a{color:inherit;text-decoration:none}
+details{background:var(--card);border-radius:14px;margin-bottom:10px;padding:10px 14px}
+summary{cursor:pointer;display:flex;gap:12px;align-items:center;list-style:none}
+summary img{width:56px;height:56px;border-radius:8px}.sp{flex:1}.r{text-align:right}
+table{width:100%;border-collapse:collapse;margin-top:8px}td{padding:6px 4px;border-top:1px solid var(--bg)}td+td{text-align:right}
+.tabs button{border:0;background:var(--card);color:var(--fg);padding:8px 16px;border-radius:99px;cursor:pointer;margin-right:6px}
+.tabs button.on{background:var(--ac);color:#fff}
+.hit{color:var(--ok);font-weight:600}.err{color:var(--er)}
+</style></head><body><main>
+<h1 id="g">Stats</h1><p class="mut" id="upd">Carregando…</p>
+<div class="grid" id="kpis"></div>
+<h2>Charts</h2>
+<div class="tabs"><button id="t-kr" class="on">Coreanos</button><button id="t-global">Globais</button></div>
+<div class="grid" id="charts" style="margin-top:12px"></div>
+<h2>Streams (Spotify)</h2><div id="albums"></div>
+<h2>MVs</h2><div class="grid" id="mvs"></div>
+<h2>Evolução</h2><div class="card"><canvas id="hist" height="110"></canvas></div>
+<script>
+const $=id=>document.getElementById(id),n=v=>v==null?"—":v.toLocaleString("pt-BR"),
+esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])),
+gain=v=>v==null?"":`<span class="up">+${n(v)}/dia</span>`;
+let D,grp="kr";
+function drawCharts(){
+  $("charts").innerHTML=D.charts.filter(c=>c.group===grp).map(c=>{
+    let b;
+    if(c.status==="pending")b=`<span class="mut">URL ainda não configurada</span>`;
+    else if(c.status==="error")b=`<span class="err">Falha na coleta</span><div class="mut">${esc(c.error)}</div>`;
+    else if(!c.hits.length)b=`<span class="mut">Fora do chart (${c.size} posições checadas)</span>`;
+    else b=c.hits.map(h=>`<div><span class="hit">#${h.rank}</span> ${esc(h.text)}</div>`).join("");
+    return `<div class="card"><b>${esc(c.name)}</b><div style="margin-top:6px">${b}</div></div>`}).join("");
+}
+$("t-kr").onclick=()=>{grp="kr";$("t-kr").className="on";$("t-global").className="";drawCharts()};
+$("t-global").onclick=()=>{grp="global";$("t-global").className="on";$("t-kr").className="";drawCharts()};
+fetch("data.json").then(r=>r.json()).then(d=>{D=d;$("g").textContent=d.group;document.title=d.group+" · Stats";
+  $("upd").textContent="Atualizado em "+new Date(d.updated).toLocaleString("pt-BR");
+  const mv=(d.mvs||[]).reduce((s,v)=>s+v.views,0),st=d.albums.reduce((s,a)=>s+(a.total||0),0),dl=d.albums.reduce((s,a)=>s+(a.daily||0),0);
+  [["Views dos MVs",d.mvs?mv:null],["Streams Spotify (álbuns)",st||null],["Ganho diário",dl||null],["Fãs Deezer",d.deezer_fans]]
+   .forEach(([k,v])=>$("kpis").insertAdjacentHTML("beforeend",`<div class="card"><div class="mut">${k}</div><div class="big">${n(v)}</div></div>`));
+  drawCharts();
+  $("albums").innerHTML=d.albums.map(a=>`<details><summary>${a.cover?`<img src="${esc(a.cover)}" alt="">`:""}
+    <div class="sp"><b>${esc(a.title)}</b><div class="mut">${esc(a.release||"")}</div></div>
+    <div class="r"><b>${n(a.total)}</b><br>${gain(a.daily)}</div></summary>
+    <table>${a.tracks.map(t=>`<tr><td>${esc(t.title)}</td><td>${n(t.streams)} ${gain(t.daily)}</td></tr>`).join("")}</table></details>`).join("")
+    ||`<p class="mut">Sem dados de álbuns.</p>`;
+  $("mvs").innerHTML=(d.mvs||[]).map(v=>`<div class="card mv"><a href="https://youtu.be/${esc(v.id)}" target="_blank" rel="noopener">
+    <img loading="lazy" src="https://i.ytimg.com/vi/${esc(v.id)}/mqdefault.jpg" alt=""><div><b>${esc(v.title)}</b></div>
+    <div class="big">${n(v.views)}</div><div class="mut">views · ${n(v.likes)} likes</div></a></div>`).join("")
+    ||`<p class="mut">Configure os IDs dos MVs e a YOUTUBE_API_KEY.</p>`;
+  const h=d.history;
+  new Chart($("hist"),{type:"line",data:{labels:h.map(x=>x.date),datasets:[
+    {label:"Views MVs",data:h.map(x=>x.mv_views),borderColor:"#d6336c",yAxisID:"y"},
+    {label:"Streams Spotify",data:h.map(x=>x.streams),borderColor:"#1db954",yAxisID:"y1"}]},
+    options:{scales:{y:{position:"left"},y1:{position:"right",grid:{drawOnChartArea:false}}}}});
+}).catch(()=>$("upd").textContent="Rode scripts/update.py para gerar o data.json.");
+</script></main></body></html>

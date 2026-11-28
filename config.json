@@ -1,0 +1,142 @@
+{
+ "group": "A2O LITE",
+ "aliases": [
+  "a2o lite",
+  "a2olite",
+  "에이투오 라이트",
+  "에이투오라이트"
+ ],
+ "deezer_artist_id": "",
+ "spotify_artist_id": "0Vkn28k7P4K95Ce3knN0hQ",
+ "apple_countries": [
+  "kr",
+  "us"
+ ],
+ "youtube_videos": [
+  {
+   "title": "NEON (MV original)",
+   "id": "D968qfUZMUE"
+  },
+  {
+   "title": "NEON (MV infinite version)",
+   "id": "G_ej20-QWng"
+  }
+ ],
+ "charts": [
+  {
+   "id": "melon-top100",
+   "group": "kr",
+   "name": "Melon TOP100",
+   "type": "html",
+   "urls": [
+    "https://www.melon.com/chart/index.htm"
+   ]
+  },
+  {
+   "id": "melon-daily",
+   "group": "kr",
+   "name": "Melon Daily",
+   "type": "html",
+   "urls": [
+    "https://www.melon.com/chart/day/index.htm"
+   ]
+  },
+  {
+   "id": "melon-hot30",
+   "group": "kr",
+   "name": "Melon HOT100 (30 dias)",
+   "type": "html",
+   "urls": [
+    "https://www.melon.com/chart/hot100/index.htm?chartType=D30"
+   ]
+  },
+  {
+   "id": "melon-hot100d",
+   "group": "kr",
+   "name": "Melon HOT100 (100 dias)",
+   "type": "html",
+   "urls": [
+    "https://www.melon.com/chart/hot100/index.htm"
+   ]
+  },
+  {
+   "id": "bugs-realtime",
+   "group": "kr",
+   "name": "Bugs Realtime",
+   "type": "html",
+   "urls": [
+    "https://music.bugs.co.kr/chart"
+   ]
+  },
+  {
+   "id": "bugs-daily",
+   "group": "kr",
+   "name": "Bugs Daily",
+   "type": "html",
+   "urls": [
+    "https://music.bugs.co.kr/chart/track/day/total"
+   ]
+  },
+  {
+   "id": "genie-realtime",
+   "group": "kr",
+   "name": "Genie Realtime",
+   "type": "html",
+   "urls": [
+    "https://www.genie.co.kr/chart/top200?pg=1",
+    "https://www.genie.co.kr/chart/top200?pg=2",
+    "https://www.genie.co.kr/chart/top200?pg=3",
+    "https://www.genie.co.kr/chart/top200?pg=4"
+   ]
+  },
+  {
+   "id": "genie-daily",
+   "group": "kr",
+   "name": "Genie Daily",
+   "type": "html",
+   "urls": [
+    "https://www.genie.co.kr/chart/top200?ditc=D&rtm=N&pg=1",
+    "https://www.genie.co.kr/chart/top200?ditc=D&rtm=N&pg=2",
+    "https://www.genie.co.kr/chart/top200?ditc=D&rtm=N&pg=3",
+    "https://www.genie.co.kr/chart/top200?ditc=D&rtm=N&pg=4"
+   ]
+  },
+  {
+   "id": "flo-realtime",
+   "group": "kr",
+   "name": "FLO Realtime",
+   "type": "json",
+   "urls": [
+    "https://www.music-flo.com/api/display/v1/browser/chart/1/track/list?size=100"
+   ]
+  },
+  {
+   "id": "vibe-daily",
+   "group": "kr",
+   "name": "VIBE Daily",
+   "type": "html",
+   "urls": [
+    "https://vibe.naver.com/chart/total"
+   ]
+  },
+  {
+   "id": "spotify-global-daily",
+   "group": "global",
+   "name": "Spotify Global Daily",
+   "type": "html",
+   "urls": [
+    "https://kworb.net/spotify/country/global_daily.html"
+   ]
+  },
+  {
+   "id": "spotify-global-weekly",
+   "group": "global",
+   "name": "Spotify Global Weekly",
+   "type": "html",
+   "urls": [
+    "https://kworb.net/spotify/country/global_weekly.html"
+   ]
+  }
+ ],
+ "respect_robots": false
+}
