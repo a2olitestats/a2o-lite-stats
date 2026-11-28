@@ -1,0 +1,210 @@
+{
+ "group": "A2O LITE",
+ "updated": "2026-11-28T04:54:55+00:00",
+ "charts": [
+  {
+   "id": "melon-top100",
+   "group": "kr",
+   "name": "Melon TOP100",
+   "status": "error",
+   "error": "<urlopen error timed out>",
+   "hits": []
+  },
+  {
+   "id": "melon-daily",
+   "group": "kr",
+   "name": "Melon Daily",
+   "status": "error",
+   "error": "<urlopen error timed out>",
+   "hits": []
+  },
+  {
+   "id": "melon-hot30",
+   "group": "kr",
+   "name": "Melon HOT100 (30 dias)",
+   "status": "error",
+   "error": "<urlopen error timed out>",
+   "hits": []
+  },
+  {
+   "id": "melon-hot100d",
+   "group": "kr",
+   "name": "Melon HOT100 (100 dias)",
+   "status": "error",
+   "error": "<urlopen error timed out>",
+   "hits": []
+  },
+  {
+   "id": "bugs-realtime",
+   "group": "kr",
+   "name": "Bugs Realtime",
+   "status": "ok",
+   "size": 103,
+   "hits": []
+  },
+  {
+   "id": "bugs-daily",
+   "group": "kr",
+   "name": "Bugs Daily",
+   "status": "ok",
+   "size": 103,
+   "hits": []
+  },
+  {
+   "id": "genie-realtime",
+   "group": "kr",
+   "name": "Genie Realtime",
+   "status": "ok",
+   "size": 200,
+   "hits": [
+    {
+     "rank": 3,
+     "text": "3 유지 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음악나누"
+    }
+   ]
+  },
+  {
+   "id": "genie-daily",
+   "group": "kr",
+   "name": "Genie Daily",
+   "status": "ok",
+   "size": 200,
+   "hits": [
+    {
+     "rank": 2,
+     "text": "2 유지 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음악나누"
+    }
+   ]
+  },
+  {
+   "id": "flo-realtime",
+   "group": "kr",
+   "name": "FLO Realtime",
+   "status": "ok",
+   "size": 100,
+   "hits": [
+    {
+     "rank": 2,
+     "text": "NEON · 2026-11-28 00:30:33 · A2O LITE · ARTIST · A2O LITE · ARTIST · A2O · ARTIST · ALBUM · NEON · 20261013 · "
+    }
+   ]
+  },
+  {
+   "id": "vibe-daily",
+   "group": "kr",
+   "name": "VIBE Daily",
+   "status": "error",
+   "error": "nenhuma linha lida (bloqueio por região ou layout mudou)",
+   "hits": []
+  },
+  {
+   "id": "spotify-global-daily",
+   "group": "global",
+   "name": "Spotify Global Daily",
+   "status": "ok",
+   "size": 200,
+   "hits": []
+  },
+  {
+   "id": "spotify-global-weekly",
+   "group": "global",
+   "name": "Spotify Global Weekly",
+   "status": "ok",
+   "size": 200,
+   "hits": []
+  },
+  {
+   "id": "apple-songs-kr",
+   "group": "global",
+   "name": "Apple Music Top 100 Músicas (KR)",
+   "status": "ok",
+   "size": 100,
+   "hits": [
+    {
+     "rank": 2,
+     "text": "A2O & A2O LITE · 6820428730 · NEON · 2026-10-13 · songs · 1794043761 · 51 · K-Pop · 34 · 음악 · 14 · 팝"
+    }
+   ]
+  },
+  {
+   "id": "apple-albums-kr",
+   "group": "global",
+   "name": "Apple Music Top 100 Álbuns (KR)",
+   "status": "ok",
+   "size": 100,
+   "hits": []
+  },
+  {
+   "id": "itunes-songs-kr",
+   "group": "global",
+   "name": "iTunes Músicas (KR)",
+   "status": "ok",
+   "size": 2,
+   "hits": []
+  },
+  {
+   "id": "itunes-albums-kr",
+   "group": "global",
+   "name": "iTunes Álbuns (KR)",
+   "status": "ok",
+   "size": 2,
+   "hits": []
+  },
+  {
+   "id": "apple-songs-us",
+   "group": "global",
+   "name": "Apple Music Top 100 Músicas (US)",
+   "status": "ok",
+   "size": 100,
+   "hits": []
+  },
+  {
+   "id": "apple-albums-us",
+   "group": "global",
+   "name": "Apple Music Top 100 Álbuns (US)",
+   "status": "ok",
+   "size": 100,
+   "hits": []
+  },
+  {
+   "id": "itunes-songs-us",
+   "group": "global",
+   "name": "iTunes Músicas (US)",
+   "status": "ok",
+   "size": 91,
+   "hits": []
+  },
+  {
+   "id": "itunes-albums-us",
+   "group": "global",
+   "name": "iTunes Álbuns (US)",
+   "status": "ok",
+   "size": 72,
+   "hits": []
+  }
+ ],
+ "albums": [
+  {
+   "title": "NEON",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/132d558f1e2a2de2764328bcdf4f72bb/250x250-000000-80-0-0.jpg",
+   "release": "2026-10-13",
+   "total": 51209644,
+   "daily": 898720,
+   "tracks": [
+    {
+     "title": "NEON",
+     "streams": 51209644,
+     "daily": 898720
+    }
+   ]
+  }
+ ],
+ "deezer_fans": 2023,
+ "history": [
+  {
+   "date": "2026-11-28",
+   "mv_views": null,
+   "streams": 103318009
+  }
+ ]
+}
