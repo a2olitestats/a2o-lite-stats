@@ -1,53 +1,38 @@
 {
  "group": "A2O LITE",
- "updated": "2026-11-28T05:53:20+00:00",
+ "updated": "2026-11-28T06:59:34+00:00",
  "charts": [
   {
    "id": "melon-top100",
    "group": "kr",
    "name": "Melon TOP100",
-   "status": "ok",
-   "size": 100,
-   "hits": [
-    {
-     "rank": 2,
-     "text": "2위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
-    }
-   ]
+   "status": "error",
+   "error": "<urlopen error timed out>",
+   "hits": []
   },
   {
    "id": "melon-daily",
    "group": "kr",
    "name": "Melon Daily",
-   "status": "ok",
-   "size": 100,
-   "hits": [
-    {
-     "rank": 2,
-     "text": "2위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
-    }
-   ]
+   "status": "error",
+   "error": "<urlopen error timed out>",
+   "hits": []
   },
   {
    "id": "melon-hot30",
    "group": "kr",
    "name": "Melon HOT100 (30 dias)",
-   "status": "ok",
-   "size": 100,
+   "status": "error",
+   "error": "<urlopen error timed out>",
    "hits": []
   },
   {
    "id": "melon-hot100d",
    "group": "kr",
    "name": "Melon HOT100 (100 dias)",
-   "status": "ok",
-   "size": 100,
-   "hits": [
-    {
-     "rank": 2,
-     "text": "2위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
-    }
-   ]
+   "status": "error",
+   "error": "<urlopen error timed out>",
+   "hits": []
   },
   {
    "id": "bugs-realtime",
@@ -172,8 +157,8 @@
    "id": "apple-albums-us",
    "group": "global",
    "name": "Apple Music Top 100 Álbuns (US)",
-   "status": "ok",
-   "size": 100,
+   "status": "error",
+   "error": "The read operation timed out",
    "hits": []
   },
   {
@@ -181,7 +166,7 @@
    "group": "global",
    "name": "iTunes Músicas (US)",
    "status": "ok",
-   "size": 91,
+   "size": 89,
    "hits": []
   },
   {
@@ -209,7 +194,7 @@
    ]
   }
  ],
- "deezer_fans": 2023,
+ "deezer_fans": 2025,
  "history": [
   {
    "date": "2026-11-28",
