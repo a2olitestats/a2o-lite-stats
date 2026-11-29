@@ -1,6 +1,6 @@
 {
  "group": "A2O LITE",
- "updated": "2026-11-29T10:48:27+00:00",
+ "updated": "2026-11-29T11:45:00+00:00",
  "charts": [
   {
    "id": "melon-top100",
@@ -73,8 +73,8 @@
    "size": 200,
    "hits": [
     {
-     "rank": 3,
-     "text": "3 유지 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음악나누"
+     "rank": 4,
+     "text": "4 1하강 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음악나"
     }
    ]
   },
@@ -132,16 +132,21 @@
    "id": "apple-songs-kr",
    "group": "global",
    "name": "Apple Music Top 100 Músicas (KR)",
-   "status": "error",
-   "error": "The read operation timed out",
-   "hits": []
+   "status": "ok",
+   "size": 100,
+   "hits": [
+    {
+     "rank": 2,
+     "text": "A2O & A2O LITE · 6820428730 · NEON · 2026-10-13 · songs · 1794043761 · 51 · K-Pop · 34 · 음악 · 14 · 팝"
+    }
+   ]
   },
   {
    "id": "apple-albums-kr",
    "group": "global",
    "name": "Apple Music Top 100 Álbuns (KR)",
-   "status": "error",
-   "error": "HTTP Error 502: Bad Gateway",
+   "status": "ok",
+   "size": 100,
    "hits": []
   },
   {
@@ -164,8 +169,8 @@
    "id": "apple-songs-us",
    "group": "global",
    "name": "Apple Music Top 100 Músicas (US)",
-   "status": "error",
-   "error": "The read operation timed out",
+   "status": "ok",
+   "size": 100,
    "hits": []
   },
   {
@@ -173,7 +178,7 @@
    "group": "global",
    "name": "Apple Music Top 100 Álbuns (US)",
    "status": "error",
-   "error": "The read operation timed out",
+   "error": "HTTP Error 504: Gateway Time-out",
    "hits": []
   },
   {
@@ -209,7 +214,7 @@
    ]
   }
  ],
- "deezer_fans": 2049,
+ "deezer_fans": 2050,
  "history": [
   {
    "date": "2026-11-28",
