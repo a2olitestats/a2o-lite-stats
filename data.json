@@ -1,6 +1,6 @@
 {
  "group": "A2O LITE",
- "updated": "2026-11-29T14:49:54+00:00",
+ "updated": "2026-11-29T15:39:04+00:00",
  "charts": [
   {
    "id": "melon-top100",
@@ -44,8 +44,8 @@
    "size": 100,
    "hits": [
     {
-     "rank": 4,
-     "text": "4위 · 단계 하락 1 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
+     "rank": 6,
+     "text": "6위 · 단계 하락 2 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
     }
    ]
   },
@@ -73,8 +73,8 @@
    "size": 200,
    "hits": [
     {
-     "rank": 4,
-     "text": "4 유지 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음악나누"
+     "rank": 13,
+     "text": "13 9하강 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음악"
     }
    ]
   },
@@ -100,7 +100,7 @@
    "hits": [
     {
      "rank": 2,
-     "text": "NEON · 2026-11-29 00:29:23 · A2O LITE · ARTIST · A2O LITE · ARTIST · A2O · ARTIST · ALBUM · NEON · 20261013 · "
+     "text": "NEON · 2026-11-30 00:15:01 · A2O LITE · ARTIST · A2O LITE · ARTIST · A2O · ARTIST · ALBUM · NEON · 20261013 · "
     }
    ]
   },
@@ -164,8 +164,8 @@
    "id": "apple-songs-us",
    "group": "global",
    "name": "Apple Music Top 100 Músicas (US)",
-   "status": "ok",
-   "size": 100,
+   "status": "error",
+   "error": "The read operation timed out",
    "hits": []
   },
   {
@@ -209,7 +209,7 @@
    ]
   }
  ],
- "deezer_fans": 2057,
+ "deezer_fans": 2058,
  "history": [
   {
    "date": "2026-11-28",
