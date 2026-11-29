@@ -1,6 +1,6 @@
 {
  "group": "A2O LITE",
- "updated": "2026-11-29T17:39:35+00:00",
+ "updated": "2026-11-29T18:42:33+00:00",
  "charts": [
   {
    "id": "melon-top100",
@@ -53,8 +53,8 @@
    "id": "bugs-realtime",
    "group": "kr",
    "name": "Bugs Realtime",
-   "status": "ok",
-   "size": 103,
+   "status": "error",
+   "error": "<urlopen error [Errno 104] Connection reset by peer>",
    "hits": []
   },
   {
@@ -132,14 +132,9 @@
    "id": "apple-songs-kr",
    "group": "global",
    "name": "Apple Music Top 100 Músicas (KR)",
-   "status": "ok",
-   "size": 100,
-   "hits": [
-    {
-     "rank": 2,
-     "text": "A2O & A2O LITE · 6820428730 · NEON · 2026-10-13 · songs · 1794043761 · 51 · K-Pop · 34 · 음악 · 14 · 팝"
-    }
-   ]
+   "status": "error",
+   "error": "The read operation timed out",
+   "hits": []
   },
   {
    "id": "apple-albums-kr",
@@ -169,8 +164,8 @@
    "id": "apple-songs-us",
    "group": "global",
    "name": "Apple Music Top 100 Músicas (US)",
-   "status": "error",
-   "error": "HTTP Error 504: Gateway Time-out",
+   "status": "ok",
+   "size": 100,
    "hits": []
   },
   {
@@ -194,7 +189,7 @@
    "group": "global",
    "name": "iTunes Álbuns (US)",
    "status": "ok",
-   "size": 72,
+   "size": 71,
    "hits": []
   }
  ],
@@ -214,7 +209,7 @@
    ]
   }
  ],
- "deezer_fans": 2062,
+ "deezer_fans": 2066,
  "history": [
   {
    "date": "2026-11-28",
