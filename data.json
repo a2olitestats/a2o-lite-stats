@@ -1,60 +1,45 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-01T01:23:13+00:00",
+ "updated": "2026-12-01T03:51:46+00:00",
  "charts": [
   {
    "id": "melon-top100",
    "group": "kr",
    "name": "Melon TOP100",
-   "status": "ok",
-   "size": 100,
-   "hits": [
-    {
-     "rank": 3,
-     "text": "3위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
-    }
-   ]
+   "status": "error",
+   "error": "<urlopen error timed out>",
+   "hits": []
   },
   {
    "id": "melon-daily",
    "group": "kr",
    "name": "Melon Daily",
-   "status": "ok",
-   "size": 100,
-   "hits": [
-    {
-     "rank": 3,
-     "text": "3위 · 단계 하락 1 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
-    }
-   ]
+   "status": "error",
+   "error": "<urlopen error timed out>",
+   "hits": []
   },
   {
    "id": "melon-hot30",
    "group": "kr",
    "name": "Melon HOT100 (30 dias)",
-   "status": "ok",
-   "size": 100,
+   "status": "error",
+   "error": "<urlopen error timed out>",
    "hits": []
   },
   {
    "id": "melon-hot100d",
    "group": "kr",
    "name": "Melon HOT100 (100 dias)",
-   "status": "ok",
-   "size": 100,
-   "hits": [
-    {
-     "rank": 3,
-     "text": "3위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
-    }
-   ]
+   "status": "error",
+   "error": "<urlopen error timed out>",
+   "hits": []
   },
   {
    "id": "bugs-realtime",
    "group": "kr",
    "name": "Bugs Realtime",
-   "status": "ok",
-   "size": 103,
+   "status": "error",
+   "error": "<urlopen error [Errno 104] Connection reset by peer>",
    "hits": []
   },
   {
@@ -73,8 +58,8 @@
    "size": 200,
    "hits": [
     {
-     "rank": 4,
-     "text": "4 유지 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음악나누"
+     "rank": 3,
+     "text": "3 1상승 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음악나"
     }
    ]
   },
@@ -86,8 +71,8 @@
    "size": 200,
    "hits": [
     {
-     "rank": 3,
-     "text": "3 유지 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음악나누"
+     "rank": 4,
+     "text": "4 1하강 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음악나"
     }
    ]
   },
@@ -140,8 +125,8 @@
    "id": "apple-albums-kr",
    "group": "global",
    "name": "Apple Music Top 100 Álbuns (KR)",
-   "status": "ok",
-   "size": 100,
+   "status": "error",
+   "error": "The read operation timed out",
    "hits": []
   },
   {
@@ -164,16 +149,16 @@
    "id": "apple-songs-us",
    "group": "global",
    "name": "Apple Music Top 100 Músicas (US)",
-   "status": "error",
-   "error": "The read operation timed out",
+   "status": "ok",
+   "size": 100,
    "hits": []
   },
   {
    "id": "apple-albums-us",
    "group": "global",
    "name": "Apple Music Top 100 Álbuns (US)",
-   "status": "ok",
-   "size": 100,
+   "status": "error",
+   "error": "The read operation timed out",
    "hits": []
   },
   {
@@ -189,7 +174,7 @@
    "group": "global",
    "name": "iTunes Álbuns (US)",
    "status": "ok",
-   "size": 79,
+   "size": 80,
    "hits": []
   }
  ],
@@ -209,7 +194,7 @@
    ]
   }
  ],
- "deezer_fans": 2091,
+ "deezer_fans": 2092,
  "history": [
   {
    "date": "2026-11-28",
