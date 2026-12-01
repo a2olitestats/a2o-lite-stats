@@ -1,6 +1,6 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-01T14:59:59+00:00",
+ "updated": "2026-12-01T16:56:42+00:00",
  "charts": [
   {
    "id": "melon-top100",
@@ -10,8 +10,8 @@
    "size": 100,
    "hits": [
     {
-     "rank": 4,
-     "text": "4위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
+     "rank": 3,
+     "text": "3위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
     }
    ]
   },
@@ -44,8 +44,8 @@
    "size": 100,
    "hits": [
     {
-     "rank": 5,
-     "text": "5위 · 단계 하락 2 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
+     "rank": 10,
+     "text": "10위 · 단계 하락 5 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운"
     }
    ]
   },
@@ -53,8 +53,8 @@
    "id": "bugs-realtime",
    "group": "kr",
    "name": "Bugs Realtime",
-   "status": "error",
-   "error": "<urlopen error [Errno 104] Connection reset by peer>",
+   "status": "ok",
+   "size": 103,
    "hits": []
   },
   {
@@ -73,8 +73,8 @@
    "size": 200,
    "hits": [
     {
-     "rank": 7,
-     "text": "7 3하강 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음악나"
+     "rank": 28,
+     "text": "28 21하강 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음"
     }
    ]
   },
@@ -99,8 +99,8 @@
    "size": 100,
    "hits": [
     {
-     "rank": 2,
-     "text": "NEON · 2026-12-01 00:29:42 · A2O LITE · ARTIST · A2O LITE · ARTIST · A2O · ARTIST · ALBUM · NEON · 20261013 · "
+     "rank": 3,
+     "text": "NEON · 2026-12-02 00:26:49 · A2O LITE · ARTIST · A2O LITE · ARTIST · A2O · ARTIST · ALBUM · NEON · 20261013 · "
     }
    ]
   },
@@ -132,21 +132,16 @@
    "id": "apple-songs-kr",
    "group": "global",
    "name": "Apple Music Top 100 Músicas (KR)",
-   "status": "ok",
-   "size": 100,
-   "hits": [
-    {
-     "rank": 2,
-     "text": "A2O & A2O LITE · 6820428730 · NEON · 2026-10-13 · songs · 1794043761 · 51 · K-Pop · 34 · 음악 · 14 · 팝"
-    }
-   ]
+   "status": "error",
+   "error": "The read operation timed out",
+   "hits": []
   },
   {
    "id": "apple-albums-kr",
    "group": "global",
    "name": "Apple Music Top 100 Álbuns (KR)",
-   "status": "ok",
-   "size": 100,
+   "status": "error",
+   "error": "The read operation timed out",
    "hits": []
   },
   {
@@ -169,8 +164,8 @@
    "id": "apple-songs-us",
    "group": "global",
    "name": "Apple Music Top 100 Músicas (US)",
-   "status": "ok",
-   "size": 100,
+   "status": "error",
+   "error": "The read operation timed out",
    "hits": []
   },
   {
@@ -194,7 +189,7 @@
    "group": "global",
    "name": "iTunes Álbuns (US)",
    "status": "ok",
-   "size": 81,
+   "size": 80,
    "hits": []
   }
  ],
@@ -214,7 +209,7 @@
    ]
   }
  ],
- "deezer_fans": 2096,
+ "deezer_fans": 2098,
  "history": [
   {
    "date": "2026-11-28",
