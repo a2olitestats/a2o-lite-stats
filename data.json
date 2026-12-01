@@ -1,6 +1,6 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-01T06:07:45+00:00",
+ "updated": "2026-12-01T09:30:12+00:00",
  "charts": [
   {
    "id": "melon-top100",
@@ -11,7 +11,7 @@
    "hits": [
     {
      "rank": 3,
-     "text": "3위 · 단계 상승 1 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
+     "text": "3위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
     }
    ]
   },
@@ -132,21 +132,16 @@
    "id": "apple-songs-kr",
    "group": "global",
    "name": "Apple Music Top 100 Músicas (KR)",
-   "status": "ok",
-   "size": 100,
-   "hits": [
-    {
-     "rank": 2,
-     "text": "A2O & A2O LITE · 6820428730 · NEON · 2026-10-13 · songs · 1794043761 · 51 · K-Pop · 34 · 음악 · 14 · 팝"
-    }
-   ]
+   "status": "error",
+   "error": "The read operation timed out",
+   "hits": []
   },
   {
    "id": "apple-albums-kr",
    "group": "global",
    "name": "Apple Music Top 100 Álbuns (KR)",
-   "status": "ok",
-   "size": 100,
+   "status": "error",
+   "error": "The read operation timed out",
    "hits": []
   },
   {
@@ -170,15 +165,15 @@
    "group": "global",
    "name": "Apple Music Top 100 Músicas (US)",
    "status": "error",
-   "error": "The read operation timed out",
+   "error": "HTTP Error 502: Bad Gateway",
    "hits": []
   },
   {
    "id": "apple-albums-us",
    "group": "global",
    "name": "Apple Music Top 100 Álbuns (US)",
-   "status": "error",
-   "error": "The read operation timed out",
+   "status": "ok",
+   "size": 100,
    "hits": []
   },
   {
@@ -186,7 +181,7 @@
    "group": "global",
    "name": "iTunes Músicas (US)",
    "status": "ok",
-   "size": 94,
+   "size": 92,
    "hits": []
   },
   {
@@ -194,7 +189,7 @@
    "group": "global",
    "name": "iTunes Álbuns (US)",
    "status": "ok",
-   "size": 79,
+   "size": 81,
    "hits": []
   }
  ],
@@ -214,7 +209,7 @@
    ]
   }
  ],
- "deezer_fans": 2091,
+ "deezer_fans": 2094,
  "history": [
   {
    "date": "2026-11-28",
