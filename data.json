@@ -1,6 +1,6 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-02T00:35:22+00:00",
+ "updated": "2026-12-02T03:17:24+00:00",
  "charts": [
   {
    "id": "melon-top100",
@@ -11,7 +11,7 @@
    "hits": [
     {
      "rank": 3,
-     "text": "3위 · 단계 상승 1 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
+     "text": "3위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
     }
    ]
   },
@@ -44,8 +44,8 @@
    "size": 100,
    "hits": [
     {
-     "rank": 3,
-     "text": "3위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
+     "rank": 2,
+     "text": "2위 · 단계 상승 1 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
     }
    ]
   },
@@ -87,7 +87,7 @@
    "hits": [
     {
      "rank": 4,
-     "text": "4 1하강 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음악나"
+     "text": "4 유지 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음악나누"
     }
    ]
   },
@@ -99,7 +99,7 @@
    "size": 100,
    "hits": [
     {
-     "rank": 5,
+     "rank": 4,
      "text": "NEON · 2026-12-02 00:26:49 · A2O LITE · ARTIST · A2O LITE · ARTIST · A2O · ARTIST · ALBUM · NEON · 20261013 · "
     }
    ]
@@ -132,14 +132,9 @@
    "id": "apple-songs-kr",
    "group": "global",
    "name": "Apple Music Top 100 Músicas (KR)",
-   "status": "ok",
-   "size": 100,
-   "hits": [
-    {
-     "rank": 2,
-     "text": "A2O & A2O LITE · 6820428730 · NEON · 2026-10-13 · songs · 1794043761 · 51 · K-Pop · 34 · 음악 · 14 · 팝"
-    }
-   ]
+   "status": "error",
+   "error": "HTTP Error 504: Gateway Time-out",
+   "hits": []
   },
   {
    "id": "apple-albums-kr",
@@ -186,7 +181,7 @@
    "group": "global",
    "name": "iTunes Músicas (US)",
    "status": "ok",
-   "size": 93,
+   "size": 92,
    "hits": []
   },
   {
@@ -194,7 +189,7 @@
    "group": "global",
    "name": "iTunes Álbuns (US)",
    "status": "ok",
-   "size": 79,
+   "size": 80,
    "hits": []
   }
  ],
