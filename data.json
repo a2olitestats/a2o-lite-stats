@@ -1,6 +1,6 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-03T17:56:14+00:00",
+ "updated": "2026-12-03T19:50:12+00:00",
  "charts": [
   {
    "id": "melon-top100",
@@ -99,7 +99,7 @@
    "size": 100,
    "hits": [
     {
-     "rank": 3,
+     "rank": 5,
      "text": "NEON · 2026-12-04 00:32:56 · A2O LITE · ARTIST · A2O LITE · ARTIST · A2O · ARTIST · ALBUM · NEON · 20261013 · "
     }
    ]
@@ -132,14 +132,9 @@
    "id": "apple-songs-kr",
    "group": "global",
    "name": "Apple Music Top 100 Músicas (KR)",
-   "status": "ok",
-   "size": 100,
-   "hits": [
-    {
-     "rank": 2,
-     "text": "A2O & A2O LITE · 6820428730 · NEON · 2026-10-13 · songs · 1794043761 · 51 · K-Pop · 34 · 음악 · 14 · 팝"
-    }
-   ]
+   "status": "error",
+   "error": "The read operation timed out",
+   "hits": []
   },
   {
    "id": "apple-albums-kr",
@@ -177,8 +172,8 @@
    "id": "apple-albums-us",
    "group": "global",
    "name": "Apple Music Top 100 Álbuns (US)",
-   "status": "error",
-   "error": "The read operation timed out",
+   "status": "ok",
+   "size": 100,
    "hits": []
   },
   {
@@ -194,12 +189,27 @@
    "group": "global",
    "name": "iTunes Álbuns (US)",
    "status": "ok",
-   "size": 73,
+   "size": 72,
    "hits": []
   }
  ],
- "albums": [],
- "deezer_fans": null,
+ "albums": [
+  {
+   "title": "NEON",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/132d558f1e2a2de2764328bcdf4f72bb/250x250-000000-80-0-0.jpg",
+   "release": "2026-10-13",
+   "total": 54744841,
+   "daily": 883799,
+   "tracks": [
+    {
+     "title": "NEON",
+     "streams": 54744841,
+     "daily": 883799
+    }
+   ]
+  }
+ ],
+ "deezer_fans": 2159,
  "history": [
   {
    "date": "2026-11-28",
