@@ -1,6 +1,6 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-04T23:49:56+00:00",
+ "updated": "2026-12-05T01:05:57+00:00",
  "charts": [
   {
    "id": "melon-top100",
@@ -10,8 +10,8 @@
    "size": 100,
    "hits": [
     {
-     "rank": 5,
-     "text": "5위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
+     "rank": 4,
+     "text": "4위 · 단계 상승 1 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
     }
    ]
   },
@@ -45,7 +45,7 @@
    "hits": [
     {
      "rank": 3,
-     "text": "3위 · 단계 상승 1 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
+     "text": "3위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
     }
    ]
   },
@@ -74,7 +74,7 @@
    "hits": [
     {
      "rank": 4,
-     "text": "4 1상승 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음악나"
+     "text": "4 유지 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음악나누"
     }
    ]
   },
@@ -99,7 +99,7 @@
    "size": 100,
    "hits": [
     {
-     "rank": 11,
+     "rank": 8,
      "text": "NEON · 2026-12-05 00:15:06 · A2O LITE · ARTIST · A2O LITE · ARTIST · A2O · ARTIST · ALBUM · NEON · 20261013 · "
     }
    ]
@@ -194,7 +194,7 @@
    "group": "global",
    "name": "iTunes Álbuns (US)",
    "status": "ok",
-   "size": 67,
+   "size": 66,
    "hits": []
   }
  ],
@@ -248,6 +248,11 @@
   },
   {
    "date": "2026-12-04",
+   "mv_views": null,
+   "streams": 110373482
+  },
+  {
+   "date": "2026-12-05",
    "mv_views": null,
    "streams": 110373482
   }
