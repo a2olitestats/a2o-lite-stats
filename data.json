@@ -1,6 +1,6 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-06T04:57:20+00:00",
+ "updated": "2026-12-06T05:56:43+00:00",
  "charts": [
   {
    "id": "melon-top100",
@@ -99,7 +99,7 @@
    "size": 100,
    "hits": [
     {
-     "rank": 8,
+     "rank": 4,
      "text": "NEON · 2026-12-06 00:22:33 · A2O LITE · ARTIST · A2O LITE · ARTIST · A2O · ARTIST · ALBUM · NEON · 20261013 · "
     }
    ]
@@ -169,16 +169,16 @@
    "id": "apple-songs-us",
    "group": "global",
    "name": "Apple Music Top 100 Músicas (US)",
-   "status": "ok",
-   "size": 100,
+   "status": "error",
+   "error": "The read operation timed out",
    "hits": []
   },
   {
    "id": "apple-albums-us",
    "group": "global",
    "name": "Apple Music Top 100 Álbuns (US)",
-   "status": "ok",
-   "size": 100,
+   "status": "error",
+   "error": "The read operation timed out",
    "hits": []
   },
   {
@@ -214,7 +214,7 @@
    ]
   }
  ],
- "deezer_fans": 2223,
+ "deezer_fans": 2224,
  "history": [
   {
    "date": "2026-11-28",
