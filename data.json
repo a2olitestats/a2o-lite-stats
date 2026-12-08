@@ -1,6 +1,6 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-08T00:59:26+00:00",
+ "updated": "2026-12-08T02:25:10+00:00",
  "charts": [
   {
    "id": "melon-top100",
@@ -10,8 +10,8 @@
    "size": 100,
    "hits": [
     {
-     "rank": 4,
-     "text": "4위 · 단계 상승 1 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
+     "rank": 5,
+     "text": "5위 · 단계 하락 1 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
     }
    ]
   },
@@ -99,7 +99,7 @@
    "size": 100,
    "hits": [
     {
-     "rank": 9,
+     "rank": 7,
      "text": "NEON · 2026-12-08 00:18:29 · A2O LITE · ARTIST · A2O LITE · ARTIST · A2O · ARTIST · ALBUM · NEON · 20261013 · "
     }
    ]
@@ -169,8 +169,8 @@
    "id": "apple-songs-us",
    "group": "global",
    "name": "Apple Music Top 100 Músicas (US)",
-   "status": "error",
-   "error": "The read operation timed out",
+   "status": "ok",
+   "size": 100,
    "hits": []
   },
   {
@@ -178,7 +178,7 @@
    "group": "global",
    "name": "Apple Music Top 100 Álbuns (US)",
    "status": "error",
-   "error": "The read operation timed out",
+   "error": "HTTP Error 502: Bad Gateway",
    "hits": []
   },
   {
@@ -214,7 +214,7 @@
    ]
   }
  ],
- "deezer_fans": 2274,
+ "deezer_fans": 2275,
  "history": [
   {
    "date": "2026-11-28",
