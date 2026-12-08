@@ -1,6 +1,6 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-08T17:51:32+00:00",
+ "updated": "2026-12-08T18:54:10+00:00",
  "charts": [
   {
    "id": "melon-top100",
@@ -53,16 +53,16 @@
    "id": "bugs-realtime",
    "group": "kr",
    "name": "Bugs Realtime",
-   "status": "ok",
-   "size": 103,
+   "status": "error",
+   "error": "nenhuma linha lida (bloqueio por região ou layout mudou)",
    "hits": []
   },
   {
    "id": "bugs-daily",
    "group": "kr",
    "name": "Bugs Daily",
-   "status": "ok",
-   "size": 103,
+   "status": "error",
+   "error": "nenhuma linha lida (bloqueio por região ou layout mudou)",
    "hits": []
   },
   {
@@ -99,7 +99,7 @@
    "size": 100,
    "hits": [
     {
-     "rank": 5,
+     "rank": 6,
      "text": "NEON · 2026-12-09 00:30:06 · A2O LITE · ARTIST · A2O LITE · ARTIST · A2O · ARTIST · ALBUM · NEON · 20261013 · "
     }
    ]
@@ -169,8 +169,8 @@
    "id": "apple-songs-us",
    "group": "global",
    "name": "Apple Music Top 100 Músicas (US)",
-   "status": "error",
-   "error": "The read operation timed out",
+   "status": "ok",
+   "size": 100,
    "hits": []
   },
   {
@@ -194,7 +194,7 @@
    "group": "global",
    "name": "iTunes Álbuns (US)",
    "status": "ok",
-   "size": 79,
+   "size": 81,
    "hits": []
   }
  ],
@@ -214,7 +214,7 @@
    ]
   }
  ],
- "deezer_fans": 2279,
+ "deezer_fans": 2281,
  "history": [
   {
    "date": "2026-11-28",
