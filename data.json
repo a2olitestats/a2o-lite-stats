@@ -1,6 +1,6 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-08T03:56:13+00:00",
+ "updated": "2026-12-08T05:02:12+00:00",
  "charts": [
   {
    "id": "melon-top100",
@@ -53,8 +53,8 @@
    "id": "bugs-realtime",
    "group": "kr",
    "name": "Bugs Realtime",
-   "status": "error",
-   "error": "<urlopen error [Errno 104] Connection reset by peer>",
+   "status": "ok",
+   "size": 103,
    "hits": []
   },
   {
@@ -99,7 +99,7 @@
    "size": 100,
    "hits": [
     {
-     "rank": 7,
+     "rank": 6,
      "text": "NEON · 2026-12-08 00:18:29 · A2O LITE · ARTIST · A2O LITE · ARTIST · A2O · ARTIST · ALBUM · NEON · 20261013 · "
     }
    ]
@@ -145,8 +145,8 @@
    "id": "apple-albums-kr",
    "group": "global",
    "name": "Apple Music Top 100 Álbuns (KR)",
-   "status": "ok",
-   "size": 100,
+   "status": "error",
+   "error": "HTTP Error 504: Gateway Time-out",
    "hits": []
   },
   {
@@ -169,8 +169,8 @@
    "id": "apple-songs-us",
    "group": "global",
    "name": "Apple Music Top 100 Músicas (US)",
-   "status": "ok",
-   "size": 100,
+   "status": "error",
+   "error": "HTTP Error 504: Gateway Time-out",
    "hits": []
   },
   {
