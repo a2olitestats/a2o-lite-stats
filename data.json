@@ -1,6 +1,6 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-10T13:34:37+00:00",
+ "updated": "2026-12-10T15:37:31+00:00",
  "charts": [
   {
    "id": "melon-top100",
@@ -11,7 +11,7 @@
    "hits": [
     {
      "rank": 5,
-     "text": "5위 · 단계 하락 1 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
+     "text": "5위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
     }
    ]
   },
@@ -44,8 +44,8 @@
    "size": 100,
    "hits": [
     {
-     "rank": 3,
-     "text": "3위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
+     "rank": 7,
+     "text": "7위 · 단계 하락 4 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
     }
    ]
   },
@@ -53,8 +53,8 @@
    "id": "bugs-realtime",
    "group": "kr",
    "name": "Bugs Realtime",
-   "status": "ok",
-   "size": 103,
+   "status": "error",
+   "error": "<urlopen error [Errno 104] Connection reset by peer>",
    "hits": []
   },
   {
@@ -100,7 +100,7 @@
    "hits": [
     {
      "rank": 4,
-     "text": "NEON · 2026-12-10 00:32:40 · A2O LITE · ARTIST · A2O LITE · ARTIST · A2O · ARTIST · ALBUM · NEON · 20261013 · "
+     "text": "NEON · 2026-12-11 00:31:03 · A2O LITE · ARTIST · A2O LITE · ARTIST · A2O · ARTIST · ALBUM · NEON · 20261013 · "
     }
    ]
   },
@@ -132,14 +132,9 @@
    "id": "apple-songs-kr",
    "group": "global",
    "name": "Apple Music Top 100 Músicas (KR)",
-   "status": "ok",
-   "size": 100,
-   "hits": [
-    {
-     "rank": 3,
-     "text": "A2O & A2O LITE · 6820428730 · NEON · 2026-10-13 · songs · 1794043761 · 51 · K-Pop · 34 · 음악 · 14 · 팝"
-    }
-   ]
+   "status": "error",
+   "error": "The read operation timed out",
+   "hits": []
   },
   {
    "id": "apple-albums-kr",
@@ -169,16 +164,16 @@
    "id": "apple-songs-us",
    "group": "global",
    "name": "Apple Music Top 100 Músicas (US)",
-   "status": "error",
-   "error": "HTTP Error 502: Bad Gateway",
+   "status": "ok",
+   "size": 100,
    "hits": []
   },
   {
    "id": "apple-albums-us",
    "group": "global",
    "name": "Apple Music Top 100 Álbuns (US)",
-   "status": "ok",
-   "size": 100,
+   "status": "error",
+   "error": "HTTP Error 502: Bad Gateway",
    "hits": []
   },
   {
@@ -186,7 +181,7 @@
    "group": "global",
    "name": "iTunes Músicas (US)",
    "status": "ok",
-   "size": 92,
+   "size": 93,
    "hits": []
   },
   {
@@ -214,7 +209,7 @@
    ]
   }
  ],
- "deezer_fans": 2316,
+ "deezer_fans": 2317,
  "history": [
   {
    "date": "2026-11-28",
