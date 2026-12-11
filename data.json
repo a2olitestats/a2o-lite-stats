@@ -1,6 +1,6 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-11T17:18:45+00:00",
+ "updated": "2026-12-11T19:08:53+00:00",
  "charts": [
   {
    "id": "melon-top100",
@@ -169,8 +169,8 @@
    "id": "apple-songs-us",
    "group": "global",
    "name": "Apple Music Top 100 Músicas (US)",
-   "status": "error",
-   "error": "The read operation timed out",
+   "status": "ok",
+   "size": 100,
    "hits": []
   },
   {
@@ -194,7 +194,7 @@
    "group": "global",
    "name": "iTunes Álbuns (US)",
    "status": "ok",
-   "size": 79,
+   "size": 78,
    "hits": []
   }
  ],
@@ -214,7 +214,7 @@
    ]
   }
  ],
- "deezer_fans": 2343,
+ "deezer_fans": 2347,
  "history": [
   {
    "date": "2026-11-28",
