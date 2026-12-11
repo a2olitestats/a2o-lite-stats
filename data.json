@@ -1,38 +1,53 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-11T21:00:14+00:00",
+ "updated": "2026-12-11T22:08:54+00:00",
  "charts": [
   {
    "id": "melon-top100",
    "group": "kr",
    "name": "Melon TOP100",
-   "status": "error",
-   "error": "<urlopen error timed out>",
-   "hits": []
+   "status": "ok",
+   "size": 100,
+   "hits": [
+    {
+     "rank": 4,
+     "text": "4위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
+    }
+   ]
   },
   {
    "id": "melon-daily",
    "group": "kr",
    "name": "Melon Daily",
-   "status": "error",
-   "error": "<urlopen error timed out>",
-   "hits": []
+   "status": "ok",
+   "size": 100,
+   "hits": [
+    {
+     "rank": 4,
+     "text": "4위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
+    }
+   ]
   },
   {
    "id": "melon-hot30",
    "group": "kr",
    "name": "Melon HOT100 (30 dias)",
-   "status": "error",
-   "error": "<urlopen error timed out>",
+   "status": "ok",
+   "size": 100,
    "hits": []
   },
   {
    "id": "melon-hot100d",
    "group": "kr",
    "name": "Melon HOT100 (100 dias)",
-   "status": "error",
-   "error": "<urlopen error timed out>",
-   "hits": []
+   "status": "ok",
+   "size": 100,
+   "hits": [
+    {
+     "rank": 4,
+     "text": "4위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
+    }
+   ]
   },
   {
    "id": "bugs-realtime",
@@ -58,8 +73,8 @@
    "size": 200,
    "hits": [
     {
-     "rank": 28,
-     "text": "28 24하강 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음"
+     "rank": 29,
+     "text": "29 1하강 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음악"
     }
    ]
   },
@@ -84,7 +99,7 @@
    "size": 100,
    "hits": [
     {
-     "rank": 7,
+     "rank": 10,
      "text": "NEON · 2026-12-12 00:12:56 · A2O LITE · ARTIST · A2O LITE · ARTIST · A2O · ARTIST · ALBUM · NEON · 20261013 · "
     }
    ]
@@ -155,7 +170,7 @@
    "group": "global",
    "name": "Apple Music Top 100 Músicas (US)",
    "status": "error",
-   "error": "HTTP Error 502: Bad Gateway",
+   "error": "The read operation timed out",
    "hits": []
   },
   {
@@ -199,7 +214,7 @@
    ]
   }
  ],
- "deezer_fans": 2350,
+ "deezer_fans": 2351,
  "history": [
   {
    "date": "2026-11-28",
