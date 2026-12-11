@@ -1,60 +1,45 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-11T11:27:48+00:00",
+ "updated": "2026-12-11T13:22:35+00:00",
  "charts": [
   {
    "id": "melon-top100",
    "group": "kr",
    "name": "Melon TOP100",
-   "status": "ok",
-   "size": 100,
-   "hits": [
-    {
-     "rank": 4,
-     "text": "4위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
-    }
-   ]
+   "status": "error",
+   "error": "<urlopen error timed out>",
+   "hits": []
   },
   {
    "id": "melon-daily",
    "group": "kr",
    "name": "Melon Daily",
-   "status": "ok",
-   "size": 100,
-   "hits": [
-    {
-     "rank": 4,
-     "text": "4위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
-    }
-   ]
+   "status": "error",
+   "error": "<urlopen error timed out>",
+   "hits": []
   },
   {
    "id": "melon-hot30",
    "group": "kr",
    "name": "Melon HOT100 (30 dias)",
-   "status": "ok",
-   "size": 100,
+   "status": "error",
+   "error": "<urlopen error timed out>",
    "hits": []
   },
   {
    "id": "melon-hot100d",
    "group": "kr",
    "name": "Melon HOT100 (100 dias)",
-   "status": "ok",
-   "size": 100,
-   "hits": [
-    {
-     "rank": 3,
-     "text": "3위 · 단계 하락 1 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
-    }
-   ]
+   "status": "error",
+   "error": "<urlopen error timed out>",
+   "hits": []
   },
   {
    "id": "bugs-realtime",
    "group": "kr",
    "name": "Bugs Realtime",
-   "status": "error",
-   "error": "<urlopen error [Errno 104] Connection reset by peer>",
+   "status": "ok",
+   "size": 103,
    "hits": []
   },
   {
@@ -145,8 +130,8 @@
    "id": "apple-albums-kr",
    "group": "global",
    "name": "Apple Music Top 100 Álbuns (KR)",
-   "status": "ok",
-   "size": 100,
+   "status": "error",
+   "error": "HTTP Error 502: Bad Gateway",
    "hits": []
   },
   {
@@ -169,8 +154,8 @@
    "id": "apple-songs-us",
    "group": "global",
    "name": "Apple Music Top 100 Músicas (US)",
-   "status": "error",
-   "error": "The read operation timed out",
+   "status": "ok",
+   "size": 100,
    "hits": []
   },
   {
@@ -186,7 +171,7 @@
    "group": "global",
    "name": "iTunes Músicas (US)",
    "status": "ok",
-   "size": 90,
+   "size": 89,
    "hits": []
   },
   {
@@ -214,7 +199,7 @@
    ]
   }
  ],
- "deezer_fans": 2336,
+ "deezer_fans": 2337,
  "history": [
   {
    "date": "2026-11-28",
