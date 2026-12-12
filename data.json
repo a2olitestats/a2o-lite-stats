@@ -1,53 +1,38 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-12T12:04:54+00:00",
+ "updated": "2026-12-12T14:22:27+00:00",
  "charts": [
   {
    "id": "melon-top100",
    "group": "kr",
    "name": "Melon TOP100",
-   "status": "ok",
-   "size": 100,
-   "hits": [
-    {
-     "rank": 4,
-     "text": "4위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
-    }
-   ]
+   "status": "error",
+   "error": "<urlopen error timed out>",
+   "hits": []
   },
   {
    "id": "melon-daily",
    "group": "kr",
    "name": "Melon Daily",
-   "status": "ok",
-   "size": 100,
-   "hits": [
-    {
-     "rank": 4,
-     "text": "4위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
-    }
-   ]
+   "status": "error",
+   "error": "<urlopen error timed out>",
+   "hits": []
   },
   {
    "id": "melon-hot30",
    "group": "kr",
    "name": "Melon HOT100 (30 dias)",
-   "status": "ok",
-   "size": 100,
+   "status": "error",
+   "error": "<urlopen error timed out>",
    "hits": []
   },
   {
    "id": "melon-hot100d",
    "group": "kr",
    "name": "Melon HOT100 (100 dias)",
-   "status": "ok",
-   "size": 100,
-   "hits": [
-    {
-     "rank": 3,
-     "text": "3위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
-    }
-   ]
+   "status": "error",
+   "error": "<urlopen error timed out>",
+   "hits": []
   },
   {
    "id": "bugs-realtime",
@@ -132,16 +117,21 @@
    "id": "apple-songs-kr",
    "group": "global",
    "name": "Apple Music Top 100 Músicas (KR)",
-   "status": "error",
-   "error": "HTTP Error 502: Bad Gateway",
-   "hits": []
+   "status": "ok",
+   "size": 100,
+   "hits": [
+    {
+     "rank": 4,
+     "text": "A2O & A2O LITE · 6820428730 · NEON · 2026-10-13 · songs · 1794043761 · 51 · K-Pop · 34 · 음악 · 14 · 팝"
+    }
+   ]
   },
   {
    "id": "apple-albums-kr",
    "group": "global",
    "name": "Apple Music Top 100 Álbuns (KR)",
-   "status": "ok",
-   "size": 100,
+   "status": "error",
+   "error": "The read operation timed out",
    "hits": []
   },
   {
@@ -164,8 +154,8 @@
    "id": "apple-songs-us",
    "group": "global",
    "name": "Apple Music Top 100 Músicas (US)",
-   "status": "ok",
-   "size": 100,
+   "status": "error",
+   "error": "The read operation timed out",
    "hits": []
   },
   {
@@ -193,23 +183,8 @@
    "hits": []
   }
  ],
- "albums": [
-  {
-   "title": "NEON",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/132d558f1e2a2de2764328bcdf4f72bb/250x250-000000-80-0-0.jpg",
-   "release": "2026-10-13",
-   "total": 61616546,
-   "daily": 831729,
-   "tracks": [
-    {
-     "title": "NEON",
-     "streams": 61616546,
-     "daily": 831729
-    }
-   ]
-  }
- ],
- "deezer_fans": 2360,
+ "albums": [],
+ "deezer_fans": null,
  "history": [
   {
    "date": "2026-11-28",
