@@ -1,53 +1,38 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-19T13:34:27+00:00",
+ "updated": "2026-12-19T14:25:38+00:00",
  "charts": [
   {
    "id": "melon-top100",
    "group": "kr",
    "name": "Melon TOP100",
-   "status": "ok",
-   "size": 100,
-   "hits": [
-    {
-     "rank": 4,
-     "text": "4위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
-    }
-   ]
+   "status": "error",
+   "error": "<urlopen error timed out>",
+   "hits": []
   },
   {
    "id": "melon-daily",
    "group": "kr",
    "name": "Melon Daily",
-   "status": "ok",
-   "size": 100,
-   "hits": [
-    {
-     "rank": 4,
-     "text": "4위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
-    }
-   ]
+   "status": "error",
+   "error": "<urlopen error timed out>",
+   "hits": []
   },
   {
    "id": "melon-hot30",
    "group": "kr",
    "name": "Melon HOT100 (30 dias)",
-   "status": "ok",
-   "size": 100,
+   "status": "error",
+   "error": "<urlopen error timed out>",
    "hits": []
   },
   {
    "id": "melon-hot100d",
    "group": "kr",
    "name": "Melon HOT100 (100 dias)",
-   "status": "ok",
-   "size": 100,
-   "hits": [
-    {
-     "rank": 3,
-     "text": "3위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
-    }
-   ]
+   "status": "error",
+   "error": "<urlopen error timed out>",
+   "hits": []
   },
   {
    "id": "bugs-realtime",
@@ -198,23 +183,8 @@
    "hits": []
   }
  ],
- "albums": [
-  {
-   "title": "NEON",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/132d558f1e2a2de2764328bcdf4f72bb/250x250-000000-80-0-0.jpg",
-   "release": "2026-10-13",
-   "total": 67875359,
-   "daily": 759359,
-   "tracks": [
-    {
-     "title": "NEON",
-     "streams": 67875359,
-     "daily": 759359
-    }
-   ]
-  }
- ],
- "deezer_fans": 2503,
+ "albums": [],
+ "deezer_fans": null,
  "history": [
   {
    "date": "2026-11-28",
