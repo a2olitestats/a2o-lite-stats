@@ -1,38 +1,53 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-21T17:34:59+00:00",
+ "updated": "2026-12-21T18:38:22+00:00",
  "charts": [
   {
    "id": "melon-top100",
    "group": "kr",
    "name": "Melon TOP100",
-   "status": "error",
-   "error": "<urlopen error timed out>",
-   "hits": []
+   "status": "ok",
+   "size": 100,
+   "hits": [
+    {
+     "rank": 4,
+     "text": "4위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
+    }
+   ]
   },
   {
    "id": "melon-daily",
    "group": "kr",
    "name": "Melon Daily",
-   "status": "error",
-   "error": "<urlopen error timed out>",
-   "hits": []
+   "status": "ok",
+   "size": 100,
+   "hits": [
+    {
+     "rank": 4,
+     "text": "4위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
+    }
+   ]
   },
   {
    "id": "melon-hot30",
    "group": "kr",
    "name": "Melon HOT100 (30 dias)",
-   "status": "error",
-   "error": "<urlopen error timed out>",
+   "status": "ok",
+   "size": 100,
    "hits": []
   },
   {
    "id": "melon-hot100d",
    "group": "kr",
    "name": "Melon HOT100 (100 dias)",
-   "status": "error",
-   "error": "<urlopen error timed out>",
-   "hits": []
+   "status": "ok",
+   "size": 100,
+   "hits": [
+    {
+     "rank": 6,
+     "text": "6위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
+    }
+   ]
   },
   {
    "id": "bugs-realtime",
@@ -84,7 +99,7 @@
    "size": 100,
    "hits": [
     {
-     "rank": 5,
+     "rank": 6,
      "text": "NEON · 2026-12-22 00:18:30 · A2O LITE · ARTIST · A2O LITE · ARTIST · A2O · ARTIST · ALBUM · NEON · 20261013 · "
     }
    ]
@@ -183,8 +198,23 @@
    "hits": []
   }
  ],
- "albums": [],
- "deezer_fans": null,
+ "albums": [
+  {
+   "title": "NEON",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/132d558f1e2a2de2764328bcdf4f72bb/250x250-000000-80-0-0.jpg",
+   "release": "2026-10-13",
+   "total": 70887859,
+   "daily": 753125,
+   "tracks": [
+    {
+     "title": "NEON",
+     "streams": 70887859,
+     "daily": 753125
+    }
+   ]
+  }
+ ],
+ "deezer_fans": 2557,
  "history": [
   {
    "date": "2026-11-28",
