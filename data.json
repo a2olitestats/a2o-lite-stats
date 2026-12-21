@@ -1,6 +1,6 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-21T22:32:38+00:00",
+ "updated": "2026-12-21T23:28:59+00:00",
  "charts": [
   {
    "id": "melon-top100",
@@ -73,8 +73,8 @@
    "size": 200,
    "hits": [
     {
-     "rank": 5,
-     "text": "5 24상승 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음악"
+     "rank": 4,
+     "text": "4 1상승 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음악나"
     }
    ]
   },
@@ -99,7 +99,7 @@
    "size": 100,
    "hits": [
     {
-     "rank": 13,
+     "rank": 12,
      "text": "NEON · 2026-12-22 00:18:30 · A2O LITE · ARTIST · A2O LITE · ARTIST · A2O · ARTIST · ALBUM · NEON · 20261013 · "
     }
    ]
@@ -194,27 +194,12 @@
    "group": "global",
    "name": "iTunes Álbuns (US)",
    "status": "ok",
-   "size": 83,
+   "size": 82,
    "hits": []
   }
  ],
- "albums": [
-  {
-   "title": "NEON",
-   "cover": "https://cdn-images.dzcdn.net/images/cover/132d558f1e2a2de2764328bcdf4f72bb/250x250-000000-80-0-0.jpg",
-   "release": "2026-10-13",
-   "total": 70887859,
-   "daily": 753125,
-   "tracks": [
-    {
-     "title": "NEON",
-     "streams": 70887859,
-     "daily": 753125
-    }
-   ]
-  }
- ],
- "deezer_fans": 2562,
+ "albums": [],
+ "deezer_fans": null,
  "history": [
   {
    "date": "2026-11-28",
