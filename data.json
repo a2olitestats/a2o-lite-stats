@@ -1,6 +1,6 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-22T12:45:57+00:00",
+ "updated": "2026-12-22T13:53:58+00:00",
  "charts": [
   {
    "id": "melon-top100",
@@ -194,7 +194,7 @@
    "group": "global",
    "name": "iTunes Álbuns (US)",
    "status": "ok",
-   "size": 81,
+   "size": 80,
    "hits": []
   }
  ],
@@ -214,7 +214,7 @@
    ]
   }
  ],
- "deezer_fans": 2577,
+ "deezer_fans": 2578,
  "history": [
   {
    "date": "2026-11-28",
