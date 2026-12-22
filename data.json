@@ -1,6 +1,6 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-22T19:43:38+00:00",
+ "updated": "2026-12-22T20:36:22+00:00",
  "charts": [
   {
    "id": "melon-top100",
@@ -69,14 +69,9 @@
    "id": "genie-realtime",
    "group": "kr",
    "name": "Genie Realtime",
-   "status": "ok",
-   "size": 200,
-   "hits": [
-    {
-     "rank": 29,
-     "text": "29 24하강 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음"
-    }
-   ]
+   "status": "error",
+   "error": "<urlopen error [Errno -5] No address associated with hostname>",
+   "hits": []
   },
   {
    "id": "genie-daily",
@@ -99,7 +94,7 @@
    "size": 100,
    "hits": [
     {
-     "rank": 8,
+     "rank": 11,
      "text": "NEON · 2026-12-23 00:20:58 · A2O LITE · ARTIST · A2O LITE · ARTIST · A2O · ARTIST · ALBUM · NEON · 20261013 · "
     }
    ]
