@@ -1,6 +1,6 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-22T06:51:56+00:00",
+ "updated": "2026-12-22T07:58:42+00:00",
  "charts": [
   {
    "id": "melon-top100",
@@ -186,7 +186,7 @@
    "group": "global",
    "name": "iTunes Músicas (US)",
    "status": "ok",
-   "size": 95,
+   "size": 94,
    "hits": []
   },
   {
