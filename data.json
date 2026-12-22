@@ -1,6 +1,6 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-22T22:33:24+00:00",
+ "updated": "2026-12-22T23:29:11+00:00",
  "charts": [
   {
    "id": "melon-top100",
@@ -73,8 +73,8 @@
    "size": 200,
    "hits": [
     {
-     "rank": 5,
-     "text": "5 24상승 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음악"
+     "rank": 4,
+     "text": "4 1상승 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음악나"
     }
    ]
   },
@@ -186,7 +186,7 @@
    "group": "global",
    "name": "iTunes Músicas (US)",
    "status": "ok",
-   "size": 94,
+   "size": 93,
    "hits": []
   },
   {
@@ -214,7 +214,7 @@
    ]
   }
  ],
- "deezer_fans": 2585,
+ "deezer_fans": 2588,
  "history": [
   {
    "date": "2026-11-28",
