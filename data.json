@@ -1,6 +1,6 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-23T19:41:11+00:00",
+ "updated": "2026-12-23T20:31:26+00:00",
  "charts": [
   {
    "id": "melon-top100",
@@ -99,7 +99,7 @@
    "size": 100,
    "hits": [
     {
-     "rank": 11,
+     "rank": 12,
      "text": "NEON · 2026-12-24 00:17:05 · A2O LITE · ARTIST · A2O LITE · ARTIST · A2O · ARTIST · ALBUM · NEON · 20261013 · "
     }
    ]
@@ -214,7 +214,7 @@
    ]
   }
  ],
- "deezer_fans": 2607,
+ "deezer_fans": 2608,
  "history": [
   {
    "date": "2026-11-28",
