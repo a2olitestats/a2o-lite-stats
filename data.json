@@ -1,6 +1,6 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-23T21:30:18+00:00",
+ "updated": "2026-12-23T22:33:09+00:00",
  "charts": [
   {
    "id": "melon-top100",
@@ -39,15 +39,15 @@
    "group": "kr",
    "name": "Bugs Realtime",
    "status": "error",
-   "error": "<urlopen error timed out>",
+   "error": "<urlopen error [Errno 104] Connection reset by peer>",
    "hits": []
   },
   {
    "id": "bugs-daily",
    "group": "kr",
    "name": "Bugs Daily",
-   "status": "error",
-   "error": "<urlopen error timed out>",
+   "status": "ok",
+   "size": 103,
    "hits": []
   },
   {
@@ -58,8 +58,8 @@
    "size": 200,
    "hits": [
     {
-     "rank": 29,
-     "text": "29 24하강 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음"
+     "rank": 6,
+     "text": "6 23상승 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음악"
     }
    ]
   },
@@ -199,7 +199,7 @@
    ]
   }
  ],
- "deezer_fans": 2609,
+ "deezer_fans": 2613,
  "history": [
   {
    "date": "2026-11-28",
