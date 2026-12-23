@@ -1,6 +1,6 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-23T16:41:12+00:00",
+ "updated": "2026-12-23T17:40:07+00:00",
  "charts": [
   {
    "id": "melon-top100",
@@ -39,15 +39,15 @@
    "group": "kr",
    "name": "Bugs Realtime",
    "status": "error",
-   "error": "<urlopen error [Errno 104] Connection reset by peer>",
+   "error": "<urlopen error timed out>",
    "hits": []
   },
   {
    "id": "bugs-daily",
    "group": "kr",
    "name": "Bugs Daily",
-   "status": "ok",
-   "size": 103,
+   "status": "error",
+   "error": "<urlopen error timed out>",
    "hits": []
   },
   {
@@ -84,7 +84,7 @@
    "size": 100,
    "hits": [
     {
-     "rank": 5,
+     "rank": 6,
      "text": "NEON · 2026-12-24 00:17:05 · A2O LITE · ARTIST · A2O LITE · ARTIST · A2O · ARTIST · ALBUM · NEON · 20261013 · "
     }
    ]
@@ -179,7 +179,7 @@
    "group": "global",
    "name": "iTunes Álbuns (US)",
    "status": "ok",
-   "size": 80,
+   "size": 82,
    "hits": []
   }
  ],
@@ -199,7 +199,7 @@
    ]
   }
  ],
- "deezer_fans": 2602,
+ "deezer_fans": 2605,
  "history": [
   {
    "date": "2026-11-28",
