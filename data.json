@@ -1,6 +1,6 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-24T12:46:20+00:00",
+ "updated": "2026-12-24T13:52:57+00:00",
  "charts": [
   {
    "id": "melon-top100",
@@ -11,7 +11,7 @@
    "hits": [
     {
      "rank": 5,
-     "text": "5위 · 단계 하락 1 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
+     "text": "5위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
     }
    ]
   },
@@ -214,7 +214,7 @@
    ]
   }
  ],
- "deezer_fans": 2616,
+ "deezer_fans": 2617,
  "history": [
   {
    "date": "2026-11-28",
