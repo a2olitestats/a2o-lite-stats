@@ -1,53 +1,38 @@
 {
  "group": "A2O LITE",
- "updated": "2026-12-25T11:34:45+00:00",
+ "updated": "2026-12-25T12:41:25+00:00",
  "charts": [
   {
    "id": "melon-top100",
    "group": "kr",
    "name": "Melon TOP100",
-   "status": "ok",
-   "size": 100,
-   "hits": [
-    {
-     "rank": 7,
-     "text": "7위 · 단계 하락 1 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
-    }
-   ]
+   "status": "error",
+   "error": "<urlopen error timed out>",
+   "hits": []
   },
   {
    "id": "melon-daily",
    "group": "kr",
    "name": "Melon Daily",
-   "status": "ok",
-   "size": 100,
-   "hits": [
-    {
-     "rank": 5,
-     "text": "5위 · 단계 하락 1 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
-    }
-   ]
+   "status": "error",
+   "error": "<urlopen error timed out>",
+   "hits": []
   },
   {
    "id": "melon-hot30",
    "group": "kr",
    "name": "Melon HOT100 (30 dias)",
-   "status": "ok",
-   "size": 100,
+   "status": "error",
+   "error": "<urlopen error timed out>",
    "hits": []
   },
   {
    "id": "melon-hot100d",
    "group": "kr",
    "name": "Melon HOT100 (100 dias)",
-   "status": "ok",
-   "size": 100,
-   "hits": [
-    {
-     "rank": 3,
-     "text": "3위 · 순위 동일 0 · 곡정보 · NEON A2O, A2O LITEA2O, A2O LITE 아티스트명 더보기 A2O A2O LITE · NEON · 좋아요 총건수 0 · 듣기 · 담기 · 다운로"
-    }
-   ]
+   "status": "error",
+   "error": "<urlopen error timed out>",
+   "hits": []
   },
   {
    "id": "bugs-realtime",
@@ -73,8 +58,8 @@
    "size": 200,
    "hits": [
     {
-     "rank": 6,
-     "text": "6 유지 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음악나누"
+     "rank": 5,
+     "text": "5 1상승 · 곡 제목 정보 페이지 · NEON A2O & A2O LITE | NEON · 듣기 · 재생목록에 추가 · 플레이리스트에 담기 · 다운로드 · 뮤직비디오 보기 · 더보기 공유하기/음악나"
     }
    ]
   },
@@ -136,7 +121,7 @@
    "size": 100,
    "hits": [
     {
-     "rank": 9,
+     "rank": 10,
      "text": "A2O & A2O LITE · 6820428730 · NEON · 2026-10-13 · songs · 1794043761 · 51 · K-Pop · 34 · 음악 · 14 · 팝"
     }
    ]
@@ -214,7 +199,7 @@
    ]
   }
  ],
- "deezer_fans": 2639,
+ "deezer_fans": 2640,
  "history": [
   {
    "date": "2026-11-28",
